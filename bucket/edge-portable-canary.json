@@ -1,20 +1,20 @@
 {
-    "version": "160.0.4435.0",
+    "version": "160.0.4436.0",
     "description": "The chromium based Microsoft Edge browser (Canary Channel)",
     "homepage": "https://www.microsoft.com/en-us/edge",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://dorado-api.chawyehsu.deno.net/edge?arch=64&channel=canary&version=160.0.4435.0&dl#/MicrosoftEdge-160.0.4435.0-x64.7z",
-            "hash": "056b01ff7931944c81f7240ad5fdabc8d7ed5d0f49214ea06a03142b17805ce4"
+            "url": "https://dorado-api.chawyehsu.deno.net/edge?arch=64&channel=canary&version=160.0.4436.0&dl#/MicrosoftEdge-160.0.4436.0-x64.7z",
+            "hash": "b45ada601bd2f4a5b01083c60344fc2b42f426694ac5bab150814701243c7eb3"
         },
         "32bit": {
-            "url": "https://dorado-api.chawyehsu.deno.net/edge?arch=86&channel=canary&version=160.0.4435.0&dl#/MicrosoftEdge-160.0.4435.0-x86.7z",
-            "hash": "48ea6a94c72d33e031ba26d0c782bb6624de701d2e4eeca315ceea2c3df70acf"
+            "url": "https://dorado-api.chawyehsu.deno.net/edge?arch=86&channel=canary&version=160.0.4436.0&dl#/MicrosoftEdge-160.0.4436.0-x86.7z",
+            "hash": "892b75624d53b426295a993a3b74f56b9fd2438763903bd8a3a15c5856b03936"
         },
         "arm64": {
-            "url": "https://dorado-api.chawyehsu.deno.net/edge?arch=arm64&channel=canary&version=160.0.4435.0&dl#/MicrosoftEdge-160.0.4435.0-arm64.7z",
-            "hash": "542cb207a51cc9761b80e6362fd30c1c2a731029aac80f028fb71a06b2c2cfae"
+            "url": "https://dorado-api.chawyehsu.deno.net/edge?arch=arm64&channel=canary&version=160.0.4436.0&dl#/MicrosoftEdge-160.0.4436.0-arm64.7z",
+            "hash": "b38184f5d7c7cedc4266e14e23f6faa39005ad8dfaed985b89c535450b78072c"
         }
     },
     "installer": {
