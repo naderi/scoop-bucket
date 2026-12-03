@@ -1,16 +1,16 @@
 {
-    "version": "163.0a1.20261202215139",
+    "version": "164.0a1.20261203190730",
     "description": "Nightly builds of Firefox: the popular open source web browser.",
     "homepage": "https://www.mozilla.org/de-DE/firefox/nightly/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://archive.mozilla.org/pub/firefox/nightly/latest-mozilla-central-l10n/firefox-163.0a1.de.win64.zip",
-            "hash": "sha512:ea70ca32117150810e1a678871456373121a7ccc7c99fc7faf3977c8d9f7f540ee508b1a4eff4245dc8dba806e38bda709d043d27d7fc10fb68659f9097e3398"
+            "url": "https://archive.mozilla.org/pub/firefox/nightly/latest-mozilla-central-l10n/firefox-164.0a1.de.win64.zip",
+            "hash": "sha512:a6a890d30c95f1325fa980b61ddc29a9a8b7161256661ab1298293f9480fc4aad996805a73c7a687602078ea779b06ffc372d9e43ff679c930fc20d0a78f7c27"
         },
         "32bit": {
-            "url": "https://archive.mozilla.org/pub/firefox/nightly/latest-mozilla-central-l10n/firefox-163.0a1.de.win32.zip",
-            "hash": "sha512:0f8b8cbb78bc17a18ebd76ca8490786f5719e35a63a13231ae70426dc3882073cac05b9350d17bf68764c12762e58a483fcdd20530ef2a8ed5bd40c894b902d1"
+            "url": "https://archive.mozilla.org/pub/firefox/nightly/latest-mozilla-central-l10n/firefox-164.0a1.de.win32.zip",
+            "hash": "sha512:bd565dd4dc254922e59295820e9f73e7e170f173424e72d8220d7e428edcaba43574389fcfe395edf0087f44a51f66216a2bda8818fda6e932ee9a63d88cab99"
         }
     },
     "extract_dir": "firefox",
