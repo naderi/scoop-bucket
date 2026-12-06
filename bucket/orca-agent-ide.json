@@ -1,12 +1,12 @@
 {
-    "version": "1.4.292",
+    "version": "1.4.293",
     "homepage": "https://www.onorca.dev",
     "description": "The AI Orchestrator, that runs Claude Code, Codex, OpenCode, and more side by side in isolated worktrees.",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stablyai/orca/releases/download/v1.4.292/orca-windows-setup.exe#/dl.7z",
-            "hash": "92189ae27b7b8fd51b8d71d15a3f02f1a2c9e6b16f751f1d70792bf137e623ac",
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.293/orca-windows-setup.exe#/dl.7z",
+            "hash": "49c7b0f86a58e3a3a8dad1b0246bd7f647a7c535a0191296438b503a61e49689",
             "pre_install": [
                 "Expand-7ZipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
                 "Remove-Item \"$dir\\`$*\" -Force -Recurse"
