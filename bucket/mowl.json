@@ -1,10 +1,10 @@
 {
-    "version": "2.2.0",
+    "version": "2.3.0",
     "description": "Mowl is a minimalist, portable WYSIWYG Markdown editor.",
     "homepage": "https://github.com/naderi/mowl/",
     "license": "MIT",
-    "url": "https://github.com/naderi/mowl/releases/download/v2.2.0/Mowl.exe",
-    "hash": "7ed3891e3978781bf8e019736a2188bb2734ba69d015a15362361693af59c411",
+    "url": "https://github.com/naderi/mowl/releases/download/v2.3.0/Mowl.exe",
+    "hash": "8f66d51b72bde42a6fdb1563595c4154d09e2f15a78e4231289209857160bb36",
     "pre_install": "if (!(Test-Path \"$persist_dir\\settings.toml\")) { New-Item \"$dir\\settings.toml\" | Out-Null }",
     "shortcuts": [
         [
