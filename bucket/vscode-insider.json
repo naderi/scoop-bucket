@@ -1,5 +1,5 @@
 {
-    "version": "1796814264469",
+    "version": "1796835902173",
     "homepage": "https://code.visualstudio.com/",
     "description": "Visual Studio Code is a lightweight but powerful source code editor (Portable Edition).",
     "license": {
@@ -14,7 +14,7 @@
                 "https://raw.githubusercontent.com/naderi/scoop-bucket/master/scripts/visual-studio-code/vscode-uninstall-context.reg"
             ],
             "hash": [
-                "cb0cdee410735bacb95a2aec7659cd3918cd15b64c69a40087e0e0c38677706c",
+                "5872047d26f7b5e8baf5ede3e17265e0fcbad37ff78aa36b81180495e5b490cd",
                 "df2a5162e72e2518e2b75b4337c8e7b46c136554872af90fa0de1cf6ebef376f"
             ]
         },
@@ -25,7 +25,7 @@
                 "https://raw.githubusercontent.com/naderi/scoop-bucket/master/scripts/visual-studio-code/vscode-uninstall-context.reg"
             ],
             "hash": [
-                "6fc8d8355c753c6ee8c071d07138685b6ae8fd07611d59c9166a1faaccf6fa05",
+                "2410c5dd86b91c6a98654fc0c1e8d30239842b50bad79246ee1acbba6c22739a",
                 "df2a5162e72e2518e2b75b4337c8e7b46c136554872af90fa0de1cf6ebef376f"
             ]
         }
