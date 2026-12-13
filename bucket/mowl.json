@@ -1,15 +1,15 @@
 {
-    "version": "2.4.0",
+    "version": "2.4.1",
     "description": "Mowl is a minimalist, portable WYSIWYG Markdown editor.",
     "homepage": "https://github.com/naderi/mowl/",
     "license": "MIT",
     "url": [
-        "https://github.com/naderi/mowl/releases/download/v2.4.0/Mowl.exe",
-        "https://github.com/naderi/mowl/releases/download/v2.4.0/lang.zip"
+        "https://github.com/naderi/mowl/releases/download/v2.4.1/Mowl.exe",
+        "https://github.com/naderi/mowl/releases/download/v2.4.1/lang.zip"
     ],
     "hash": [
-        "291476ba3cd69317ceb315dd642fd135208b98deed37f75e167e9c164f8d331b",
-        "49127a3fb05360eec3a6e43ead5a4aaecace019aef9e56cb90be186cd50f8a7b"
+        "72262d6daf7f84163afa2ea4b24106268c134620a5597f1acba52de35c9ce216",
+        "cc0b59e341aa1578c5a68001caddc100e42d30d36785fd0b0010213d3aae22e2"
     ],
     "pre_install": "if (!(Test-Path \"$persist_dir\\settings.toml\")) { New-Item \"$dir\\settings.toml\" | Out-Null }",
     "post_install": "if (Test-Path \"$persist_dir\\lang\") { New-Item -ItemType Directory -Force \"$dir\\lang\" | Out-Null; Copy-Item \"$persist_dir\\lang\\*.user.json\" \"$dir\\lang\" -Force -ErrorAction SilentlyContinue }",
