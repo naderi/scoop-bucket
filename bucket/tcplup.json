@@ -7,7 +7,7 @@
         "url": "https://github.com/naderi/tcplup/blob/main/LICENSE"
     },
     "url": "https://github.com/naderi/tcplup/releases/download/v1.19.0/TCplup.exe",
-    "hash": "47ebbd136589509e4708d3a14ab7b271e516ff989c48c2439432099d24f174f4",
+    "hash": "de4c47cf27ac9f4df3498387607fb6c00743ebd25ca655fa9799229baad8ee9f",
     "pre_install": "if (!(Test-Path \"$persist_dir\\TCplup.json\")) { Set-Content \"$dir\\TCplup.json\" '{}' -Encoding ASCII }; if (!(Test-Path \"$persist_dir\\TCplup.ini\")) { Set-Content \"$dir\\TCplup.ini\" '[Settings]' -Encoding ASCII }",
     "shortcuts": [
         [
