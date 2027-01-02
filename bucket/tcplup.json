@@ -1,13 +1,13 @@
 {
-    "version": "1.19.2",
+    "version": "1.19.3",
     "description": "Updater for Total Commander plugins - looks for new versions on totalcmd.net, ghisler.com and GitHub and installs them.",
     "homepage": "https://github.com/naderi/tcplup/",
     "license": {
         "identifier": "Freeware",
         "url": "https://github.com/naderi/tcplup/blob/main/LICENSE"
     },
-    "url": "https://github.com/naderi/tcplup/releases/download/v1.19.2/TCplup.exe",
-    "hash": "9acc88d67e219f645023635faf3729fbb1be0373e7e037b1564509cb1c6a7b59",
+    "url": "https://github.com/naderi/tcplup/releases/download/v1.19.3/TCplup.exe",
+    "hash": "d9d2bf2ac5a2fd6e4f2ead782c843454a7359d7b52f34f4f2367416ab090cf75",
     "pre_install": "if (!(Test-Path \"$persist_dir\\TCplup.json\")) { Set-Content \"$dir\\TCplup.json\" '{}' -Encoding ASCII }; if (!(Test-Path \"$persist_dir\\TCplup.ini\")) { Set-Content \"$dir\\TCplup.ini\" '[Settings]' -Encoding ASCII }",
     "shortcuts": [
         [
