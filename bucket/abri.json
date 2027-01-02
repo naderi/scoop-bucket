@@ -1,5 +1,5 @@
 {
-    "version": "0.9.10",
+    "version": "0.9.11",
     "description": "Tray app for rclone: browse, mount and sync your cloud storage.",
     "homepage": "https://github.com/naderi/abri/",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "Mounting drives needs WinFsp: https://winfsp.dev/rel/",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/naderi/abri/releases/download/v0.9.10/Abri.exe",
-            "hash": "1fa065a259b2d55b45f0dc1eed78adcf8800c0398ce6b3eb5fe9849090e4d721"
+            "url": "https://github.com/naderi/abri/releases/download/v0.9.11/Abri.exe",
+            "hash": "a323835d7f65018b697e6be0a6f8512d504d5b97f39d22bc3d11b6d9d218d873"
         }
     },
     "pre_install": [
